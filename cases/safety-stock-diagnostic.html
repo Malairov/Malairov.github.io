@@ -4,13 +4,13 @@
 <meta charset="utf-8"/>
 <meta content="v78-business-delivery" name="build-version"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Rebuilding a Decision Process That Could Silently Hide Risk | Pavlo Malairov, PMP</title>
-<meta content="Tracing a silent decision-control failure through source data, automation and exception logic, then making uncertain cases visible for human review." name="description"/>
+<title>The Report Looked Clean. That Was the Problem. | Pavlo Malairov, PMP</title>
+<meta content="An automated ordering report was quietly removing new and low-history items before anyone reviewed them. Every step worked as designed. Together they turned &quot;not enough data&quot; into &quot;nothing to order&quot;." name="description"/>
 <link href="https://malairov.github.io/cases/safety-stock-diagnostic.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <meta content="article" property="og:type"/>
-<meta content="Rebuilding a Decision Process That Could Silently Hide Risk | Pavlo Malairov, PMP" property="og:title"/>
-<meta content="Tracing a silent decision-control failure through source data, automation and exception logic, then making uncertain cases visible for human review." property="og:description"/>
+<meta content="The Report Looked Clean. That Was the Problem. | Pavlo Malairov, PMP" property="og:title"/>
+<meta content="An automated ordering report was quietly removing new and low-history items before anyone reviewed them. Every step worked as designed. Together they turned &quot;not enough data&quot; into &quot;nothing to order&quot;." property="og:description"/>
 <meta content="https://malairov.github.io/cases/safety-stock-diagnostic.html" property="og:url"/>
 <meta content="https://malairov.github.io/assets/og-diagnostic.png" property="og:image"/>
 <meta content="Operational control and decision assurance case study" property="og:image:alt"/>
@@ -23,8 +23,8 @@
 <meta content="en_CA" property="og:locale"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
-<meta content="Rebuilding a Decision Process That Could Silently Hide Risk | Pavlo Malairov, PMP" name="twitter:title"/>
-<meta content="Tracing a silent decision-control failure through source data, automation and exception logic, then making uncertain cases visible for human review." name="twitter:description"/>
+<meta content="The Report Looked Clean. That Was the Problem. | Pavlo Malairov, PMP" name="twitter:title"/>
+<meta content="An automated ordering report was quietly removing new and low-history items before anyone reviewed them. Every step worked as designed. Together they turned &quot;not enough data&quot; into &quot;nothing to order&quot;." name="twitter:description"/>
 <meta content="Operational control and decision assurance case study" name="twitter:image:alt"/>
 <meta content="https://malairov.github.io/assets/og-diagnostic.png" name="twitter:image"/>
 <meta content="image/png" property="og:image:type"/>
@@ -36,11 +36,11 @@
 {
   "@context":"https://schema.org",
   "@type":"CreativeWork",
-  "headline":"Rebuilding a Decision Process That Could Silently Hide Risk",
+  "headline":"The Report Looked Clean. That Was the Problem.",
   "author":{"@type":"Person","name":"Pavlo Malairov"},
   "url":"https://malairov.github.io/cases/safety-stock-diagnostic.html",
-  "description":"Tracing a silent decision-control failure through source data, automation and exception logic, then making uncertain cases visible for human review.",
-  "dateModified":"2026-11-19",
+  "description":"An automated ordering report was quietly removing new and low-history items before anyone reviewed them. Every step worked as designed. Together they turned \"not enough data\" into \"nothing to order\".",
+  "dateModified":"2026-11-22",
   "inLanguage":"en-CA",
   "image":"https://malairov.github.io/assets/og-diagnostic.png",
   "mainEntityOfPage":{"@type":"WebPage","@id":"https://malairov.github.io/cases/safety-stock-diagnostic.html"}
@@ -110,13 +110,13 @@
 </style>
 
 </head>
-<body class="case-page business-delivery-case portfolio-case" data-analytics-page="case-operational-assurance">
+<body class="case-page business-delivery-case portfolio-case case-three" data-analytics-page="case-operational-assurance">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="shell header-inner">
     <a aria-label="Pavlo Malairov portfolio home" class="brand" href="../index.html">
       <span aria-hidden="true" class="brand-mark">PM</span>
-      <span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical delivery · working systems</span></span>
+      <span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical Project Manager · Delivery &amp; Operations</span></span>
     </a>
     <nav aria-label="Primary navigation" class="nav-links" id="primaryNav">
       <a aria-current="location" href="../index.html#work">Selected work</a>
@@ -132,133 +132,28 @@
   </div>
   <div aria-hidden="true" class="reading-progress"><span></span></div>
 </header>
-<main id="main" tabindex="-1">
-
-<section class="case-hero">
-  <div class="shell">
-    <nav aria-label="Breadcrumb" class="case-breadcrumb"><ol><li><a href="../index.html#work">Selected work</a></li><li aria-current="page">Operational control & decision assurance</li></ol></nav>
-    <div class="case-hero-grid">
-      <div class="case-hero-copy reveal">
-        <span class="eyebrow">Case 03 · Operational assurance · Process improvement</span>
-        <h1>Rebuilding a Decision Process That Could Silently Hide Risk</h1>
-        <p class="lede">A technically successful automated workflow could still remove new or low-history exceptions before human review. I treated the problem as an end-to-end business-control failure: traced the complete decision chain, isolated where uncertainty was being converted into false confidence, rebuilt the exception logic, validated the scenarios, and added preventive governance.</p>
-      </div>
-      <aside class="case-hero-aside reveal">
-        <ul class="case-fact-list">
-          <li><strong>Problem</strong><span>Silent exception loss</span></li>
-          <li><strong>Risk</strong><span>Decision-makers could miss unresolved work</span></li>
-          <li><strong>Method</strong><span>End-to-end process & control tracing</span></li>
-          <li><strong>Outcome</strong><span>Visible, explainable exception decisions</span></li>
-        </ul>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section aria-label="Case evidence" class="proof-bar">
-  <div class="shell case-proof-grid">
-    <div class="case-proof"><strong>5</strong><span>control stages traced</span></div>
-    <div class="case-proof"><strong>4</strong><span>core scenarios validated</span></div>
-    <div class="case-proof"><strong>1</strong><span>central exception-review path</span></div>
-    <div class="case-proof"><strong>End-to-end</strong><span>reconciliation</span></div>
-    <div class="case-proof"><strong>Visible</strong><span>failure states</span></div>
-    <div class="case-proof"><strong>Preventive</strong><span>governance</span></div>
-  </div>
-</section>
-
-<section class="case-visual-section" aria-labelledby="case03-visual-title">
-  <div class="shell">
-    <div class="case-visual-heading"><span class="eyebrow">Decision trace / 03</span><h2 id="case03-visual-title">Follow the record to the decision surface.</h2></div>
-    <div class="case-map" role="img" aria-label="Source records flow through transformation, calculation, automation and classification to a human review view; uncertain records remain visible">
-      <div class="case-map-node"><span>01 / Source</span><strong>Input records</strong><small>Counts and keys</small></div>
-      <div class="case-map-node"><span>02 / Transform</span><strong>Structured data</strong><small>Preserve identity</small></div>
-      <div class="case-map-node"><span>03 / Calculate</span><strong>Evidence state</strong><small>Unknown stays distinct</small></div>
-      <div class="case-map-node"><span>04 / Classify</span><strong>Automation rules</strong><small>Explain exclusions</small></div>
-      <div class="case-map-node"><span>05 / Review</span><strong>Decision surface</strong><small>Uncertainty visible</small></div>
-    </div>
-    <p class="case-map-note">Uncertain records → explicit review reason, owner and decision path.</p>
-  </div>
-</section>
-
-<section class="case-section">
-  <div class="shell case-section-grid">
-    <div class="case-section-title reveal"><span class="section-number">01 / Management failure</span><h2>The system was technically valid. The decision process was not.</h2></div>
-    <div class="case-section-body reveal">
-      <p class="lead">The defect was not simply a bad formula or macro. Several individually reasonable rules combined to turn “insufficient evidence” into “no action required.” The final output looked clean precisely because the unresolved work had disappeared.</p>
-      <div class="before-after">
-        <article><span class="label">Failure state</span><h3>Uncertainty was interpreted as absence of demand.</h3><ul>
-          <li>New item had little or no history</li><li>Calculation produced blank, zero, or neutral state</li><li>Classification downgraded the item</li><li>Filter removed it from the manager’s review surface</li>
-        </ul></article>
-        <article><span class="label">Control principle</span><h3>Uncertainty must remain visible until someone resolves it.</h3><ul>
-          <li>Preserve a distinct uncertainty state</li><li>Assign review reason and ownership</li><li>Use temporary protection when evidence is incomplete</li><li>Close only after an explicit business disposition</li>
-        </ul></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="case-section">
-  <div class="shell case-section-grid">
-    <div class="case-section-title reveal"><span class="section-number">02 / Assurance process</span><h2>Six control processes turned a hidden defect into an explainable decision chain.</h2></div>
-    <div class="case-section-body reveal">
-      <div class="delivery-system">
-        <article class="delivery-step"><span class="step-no">01 · Detect</span><h3>Find the management symptom</h3><p>Identify why expected exceptions are absent from the decision surface rather than assuming the final output is complete.</p><span class="output"><strong>Output:</strong> observable failure condition</span></article>
-        <article class="delivery-step"><span class="step-no">02 · Trace</span><h3>Follow the full process</h3><p>Trace records through source input, transformation, formulas, automation, classification, and final filters.</p><span class="output"><strong>Output:</strong> stage-by-stage evidence</span></article>
-        <article class="delivery-step"><span class="step-no">03 · Diagnose</span><h3>Separate defect from decision logic</h3><p>Determine whether the failure comes from data, structure, calculation, automation, business rules, or the interaction between them.</p><span class="output"><strong>Output:</strong> root-cause model</span></article>
-        <article class="delivery-step"><span class="step-no">04 · Redesign</span><h3>Make uncertainty explicit</h3><p>Introduce visible exception states, ownership, exclusion reasons, dynamic structure, and fail-visible controls.</p><span class="output"><strong>Output:</strong> corrected control design</span></article>
-        <article class="delivery-step"><span class="step-no">05 · Validate</span><h3>Test scenarios, not just code</h3><p>Validate null, zero, sparse, and mature-history scenarios and reconcile record counts and keys between stages.</p><span class="output"><strong>Output:</strong> evidence that the decision chain holds</span></article>
-        <article class="delivery-step"><span class="step-no">06 · Govern</span><h3>Prevent silent regression</h3><p>Make structural changes testable, preserve exclusion reasons, and require visible errors when a stage stops reconciling.</p><span class="output"><strong>Output:</strong> preventive assurance</span></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="case-section">
-  <div class="shell case-section-grid">
-    <div class="case-section-title reveal"><span class="section-number">03 / Corrective decisions</span><h2>The strongest controls were managerial rules expressed through the system.</h2></div>
-    <div class="case-section-body reveal">
-      <div class="decision-grid">
-        <article class="decision"><span class="index">01</span><h3>No silent exclusions</h3><p>An item may leave the review surface only when the system records why, by which rule, and where the decision can be audited.</p></article>
-        <article class="decision"><span class="index">02</span><h3>Reconcile every stage</h3><p>Counts and keys are compared across source, transformed data, calculated state, automated output, and the final review view.</p></article>
-        <article class="decision"><span class="index">03</span><h3>Fail visibly</h3><p>Missing headers, structural changes, duplicate keys, or reconciliation gaps create a visible error instead of a plausible partial result.</p></article>
-        <article class="decision"><span class="index">04</span><h3>Protect abnormal states</h3><p>New and sparse-history cases remain visible until evidence supports a normal classification or deliberate disposition.</p></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="case-section case-results-section section-navy">
-  <div class="shell case-section-grid">
-    <div class="case-section-title reveal"><span class="section-number">04 / Business value</span><h2>Control assurance made the automated process trustworthy enough to support decisions.</h2></div>
-    <div class="case-section-body reveal">
-      <div class="case-result-grid" aria-label="Control assurance evidence"><div><strong>5</strong><span>control stages traced</span></div><div><strong>4</strong><span>core scenarios validated</span></div><div><strong>1</strong><span>central exception-review path</span></div></div>
-      <table class="outcome-table">
-        <thead><tr><th>Level</th><th>What changed</th><th>Management value</th></tr></thead>
-        <tbody>
-          <tr><td>Decision quality</td><td>Unknown and abnormal states remained visible instead of being converted into “no action.”</td><td>Lower false-confidence risk</td></tr>
-          <tr><td>Operational control</td><td>Exceptions followed one explicit review path with reason, state, and ownership.</td><td>More reliable follow-through</td></tr>
-          <tr><td>Technical assurance</td><td>Data transformations, formulas, automation, and filters were reconciled as one chain.</td><td>Fewer silent failures</td></tr>
-          <tr><td>Governance</td><td>Scenario tests and structural checks made future changes verifiable.</td><td>Repeatable control assurance</td></tr>
-        </tbody>
-      </table>
-      <div class="value-chain"><strong>Management principle</strong>Automation is valuable only when a manager can explain what the system included, excluded, blocked, classified as uncertain, and surfaced for action.</div>
-    </div>
-  </div>
-</section>
-
-<section class="case-section">
-  <div class="shell case-section-grid">
-    <div class="case-section-title reveal"><span class="section-number">05 / Transferability</span><h2>The method applies anywhere an automated workflow influences operational decisions.</h2></div>
-    <div class="case-section-body reveal">
-      <div class="transfer-grid">
-        <article><h3>Process improvement</h3><p>Diagnose the complete system that produces the outcome instead of repeatedly repairing the most visible symptom.</p></article>
-        <article><h3>Implementation assurance</h3><p>Validate data, interfaces, automation, business rules, exceptions, and user-facing decision states as one delivery chain.</p></article>
-        <article><h3>Operational risk</h3><p>Prevent technically valid logic from hiding unresolved business risk behind a clean dashboard or report.</p></article>
-      </div>
-    </div>
-  </div>
-</section>
-
+<main id="main" tabindex="-1" class="story-main">
+<section class="case-hero"><div class="shell"><nav class="case-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../index.html#work">Selected work</a></li><li aria-current="page">Decision assurance</li></ol></nav>
+<div class="case-hero-grid"><div class="case-hero-copy reveal"><span class="eyebrow">Case 03 · Decision assurance · Process improvement</span><h1>The Report Looked Clean. That Was the Problem.</h1><p class="lede">An automated ordering report was quietly removing new and low-history items before anyone reviewed them. Every step worked as designed. Together they turned "not enough data" into "nothing to order".</p></div><aside class="case-hero-aside story-hero-aside reveal"><span>The decision risk</span><p>The manager saw a tidy list and had no reason to doubt it.</p></aside></div></div></section>
+<section class="proof-bar story-figures" aria-label="Case figures"><div class="shell story-figures-grid">
+<div class="story-figure story-figure-lead"><strong>5</strong><span>stages traced</span></div>
+<div class="story-figure"><strong>4</strong><span>scenarios tested</span></div>
+<div class="story-figure"><strong>1</strong><span>review queue</span></div>
+<div class="story-figure"><strong>0</strong><span>unexplained exclusions allowed</span></div>
+</div></section>
+<section class="case-visual-section story-visual" aria-labelledby="case03-visual-title"><div class="shell"><div class="story-heading reveal"><span class="section-number">Decision trace</span><h2 id="case03-visual-title">Follow each record to the review list.</h2></div>
+<div class="case-map reveal" role="img" aria-label="Source data flows through Power Query, formulas, VBA automation and a final review filter; uncertain items must remain visible">
+<div class="case-map-node"><span>Input</span><strong>Source data</strong><small>New items enter</small></div>
+<div class="case-map-node"><span>Transform</span><strong>Power Query</strong><small>History is prepared</small></div>
+<div class="case-map-node"><span>Calculate</span><strong>Formulas</strong><small>Forecast and priority</small></div>
+<div class="case-map-node"><span>Automate</span><strong>VBA</strong><small>Classification runs</small></div>
+<div class="case-map-node"><span>Decide</span><strong>Review filter</strong><small>Uncertainty stays visible</small></div>
+</div></div></section>
+<section class="story-section "><div class="shell"><div class="story-heading reveal"><span class="section-number">What was going wrong</span><h2>“Not enough data” became “nothing to order”.</h2></div><div class="story-content reveal"><p>The report ran through five stages: source data, Power Query, formulas, VBA automation and a final review filter. A new item with little or no history got a blank or zero forecast, was classified as low priority, and the filter removed it. The manager saw a tidy list and had no reason to doubt it.</p><p class="story-incident">Example: one filter still used an old vendor label, so it hid 18 rows, including four of the 40 most-used items, all with zero stock.</p></div></div></section>
+<section class="story-section story-steps-section"><div class="shell"><div class="story-heading reveal"><span class="section-number">What I did</span><h2>Made every exclusion explainable.</h2></div><div class="story-content reveal"><ul class="story-steps"><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 16h17m-6-6 6 6-6 6M5 7h8M5 25h8"/></svg><p><strong>Traced record counts stage by stage</strong> until I found where items disappeared.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 16h17m-6-6 6 6-6 6M5 7h8M5 25h8"/></svg><p><strong>Made “uncertain” its own state.</strong> An item without enough history now carries a reason and an owner instead of being treated as zero demand.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 16h17m-6-6 6 6-6 6M5 7h8M5 25h8"/></svg><p><strong>Tested four scenarios:</strong> no history, zero usage, sparse history and mature history.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 16h17m-6-6 6 6-6 6M5 7h8M5 25h8"/></svg><p><strong>Reconciled every stage.</strong> Counts must match between stages; if they do not, the report shows an error instead of a partial result.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 16h17m-6-6 6 6-6 6M5 7h8M5 25h8"/></svg><p><strong>Made structure changes fail loudly.</strong> A missing or renamed column now stops the run with a message.</p></li></ul></div></div></section>
+<section class="story-callout section-navy"><div class="shell reveal"><span class="section-number">The rule I left behind</span><h2>No item leaves the review list without a recorded reason.</h2><p>Uncertain items remain visible until a person can review them.</p></div></section>
+<section class="story-results section-navy" id="results"><div class="shell"><div class="story-heading reveal"><span class="section-number">Results</span><h2>Uncertainty now reaches a person.</h2></div><div class="story-result-figures reveal"><div class="story-result-lead"><strong>1</strong><span>central exception-review queue</span></div></div>
+<ul class="story-results-list reveal"><li>One central exception-review queue instead of silent exclusions</li><li>Five stages reconciled end to end</li><li>The same principle now runs in my automation: exact matches act automatically, uncertain ones go to a person (see <a href="automation-ai-delivery.html">case 04</a>)</li></ul></div></section>
 <section class="case-next">
   <div class="shell case-inquiry">
     <div><span class="eyebrow">Discuss an opportunity</span>
