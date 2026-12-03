@@ -497,14 +497,14 @@
   }
 
   const flowDescriptions = {
-    "work-order": ["Work-order requests", "Requests become structured records before matching or action occurs."],
+    "work-order": ["Service requests", "Requests become structured records before matching or action occurs."],
     receipts: ["Daily receipts", "Confirmed arrivals update shared records for reconciliation and lead-time measurement."],
     orders: ["Weekly purchase orders", "Order records enter the shared system with statuses that can be checked and traced."],
-    items: ["Item requests", "Item requests are normalized so ownership, status and exceptions stay visible."],
-    usage: ["Daily usage", "Point-of-use events become structured inputs for ordering and exception review."],
-    counts: ["Cycle counts", "Physical counts can be compared with recorded stock to expose differences."],
-    snapshots: ["Stock snapshots", "Stock snapshots provide a consistent state to compare with new events."],
-    site: ["Second-site data", "A second site follows the same field and status rules before data is reconciled."],
+    items: ["User requests", "User requests are normalized so ownership, status and exceptions stay visible."],
+    usage: ["Daily usage events", "Point-of-use events become structured inputs for decision support and exception review."],
+    counts: ["Audit counts", "Physical audit counts are compared with system records to expose differences."],
+    snapshots: ["Platform snapshots", "Scheduled platform snapshots provide a consistent state to compare with new events."],
+    site: ["Second-site feed", "A second site follows the same field and status rules before data is reconciled."],
   };
   const flowNodes = [...document.querySelectorAll("[data-flow-node]")];
   const architectureBoard = document.querySelector("[data-architecture]");

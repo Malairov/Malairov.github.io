@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Event-Driven Data Platform on Microsoft 365 | Pavlo Malairov, PMP</title>
+<meta name="description" content="How Pavlo Malairov designed an event-driven data platform on Microsoft 365, with idempotent imports, audit logs and human review of uncertain matches."/>
+<link rel="canonical" href="https://malairov.github.io/cases/event-driven-platform.html"/>
+<meta name="robots" content="index,follow"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="Event-Driven Data Platform on Microsoft 365 | Pavlo Malairov, PMP"/>
+<meta property="og:description" content="Eight event-driven workflows turn email, platform exports and spreadsheets into one reconciled record, with no additional spend."/>
+<meta property="og:url" content="https://malairov.github.io/cases/event-driven-platform.html"/>
+<meta property="og:image" content="https://malairov.github.io/assets/og-platform.png"/>
+<meta property="og:image:alt" content="Event-driven data platform case study"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Event-Driven Data Platform on Microsoft 365 | Pavlo Malairov, PMP"/>
+<meta name="twitter:description" content="Eight event-driven workflows on Microsoft 365, with idempotent imports, audit logs and human review."/>
+<meta name="twitter:image" content="https://malairov.github.io/assets/og-platform.png"/>
+<meta name="theme-color" content="#f4f0e7"/>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"/>
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"/>
+<link rel="stylesheet" href="../css/site.css?v=79"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{
+  "@context":"https://schema.org",
+  "@type":"CreativeWork",
+  "headline":"Event-Driven Data Platform on Microsoft 365",
+  "author":{"@type":"Person","name":"Pavlo Malairov"},
+  "url":"https://malairov.github.io/cases/event-driven-platform.html",
+  "dateModified":"2026-12-03",
+  "inLanguage":"en-CA",
+  "image":"https://malairov.github.io/assets/og-platform.png"
+}</script>
+</head>
+<body class="case-page automation-case" data-analytics-page="automation">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" aria-label="Pavlo Malairov portfolio home" href="../index.html"><span aria-hidden="true" class="brand-mark">PM</span><span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical Project Manager · Delivery &amp; Operations</span></span></a>
+<nav class="nav-links" id="primaryNav" aria-label="Primary navigation"><a href="../index.html#work">Selected work</a><a href="../index.html#skills">Skills</a><a href="../index.html#approach">Approach</a><a href="../index.html#background">Background</a><a class="mobile-nav-only" href="../index.html#contact">Contact</a></nav>
+<div class="header-actions"><a class="button button-secondary desktop-only" href="../index.html#contact">Contact</a><button type="button" class="menu-toggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Open navigation menu"><span></span></button></div>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="case-hero"><div class="shell">
+<nav class="case-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../index.html#work">Selected work</a></li><li aria-current="page">Data platform</li></ol></nav>
+<div class="case-hero-grid"><div class="case-hero-copy reveal"><span class="eyebrow">Case 01 · Data platform · Automation</span><h1>Event-Driven Data Platform on Microsoft 365</h1><p class="lede">I designed and delivered a data platform on the Microsoft 365 tools already licensed: eight event-driven workflows that turn email, vendor-platform exports and spreadsheets into one reconciled record. Exact matches move automatically. Uncertain ones stay with a person.</p></div>
+<aside class="case-hero-aside reveal" aria-label="Case context"><ul class="case-fact-list"><li><strong>Role</strong><span>Sole on-site lead</span></li><li><strong>Setting</strong><span>Production-critical program at a major aerospace manufacturer</span></li><li><strong>Constraint</strong><span>No additional spend</span></li><li><strong>Method</strong><span>Automation with review and audit controls</span></li><li><strong>Stack</strong><span>Power Automate, Office Scripts (TypeScript), Excel Online, OneDrive</span></li></ul></aside></div>
+</div></section>
+<div class="case-context-bar" aria-label="Case constraints and method"><div class="shell"><span>Existing Microsoft 365 tools</span><span>No additional spend</span><span>Human review for uncertain matches</span></div></div>
+<section class="case-section" id="problem"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Problem</span><h2>One lead, scattered inputs and manual reconciliation.</h2></div><div class="case-section-body reveal"><p class="lead">The work arrived through email, vendor platforms and spreadsheets. Each reconciliation depended on manual checking.</p><p>I needed a system that could carry routine work across shifts while keeping exceptions visible. I designed it around the tools already in place, with no additional spend.</p></div></div></section>
+<section class="case-section architecture-section" id="architecture"><div class="shell">
+  <div class="architecture-heading reveal"><div><span class="section-number">Architecture</span><h2>Events move the work. People settle uncertainty.</h2></div><p class="lead">I designed and implemented eight event-driven workflows. Select or focus a node to see its role.</p></div>
+  <div class="architecture-board reveal" data-architecture aria-label="Eight workflow inputs through shared tables and reconciliation to reports, review and decision support">
+    <div class="arch-flow">
+      <div class="arch-stage flow-intake"><span class="flow-stage-label">01 / Intake</span><div class="flow-inputs">
+        <button type="button" class="flow-input is-active" data-flow-node="work-order" aria-pressed="true">Service requests</button>
+        <button type="button" class="flow-input" data-flow-node="receipts" aria-pressed="false">Daily receipts</button>
+        <button type="button" class="flow-input" data-flow-node="orders" aria-pressed="false">Weekly purchase orders</button>
+        <button type="button" class="flow-input" data-flow-node="items" aria-pressed="false">User requests</button>
+        <button type="button" class="flow-input" data-flow-node="usage" aria-pressed="false">Daily usage events</button>
+        <button type="button" class="flow-input" data-flow-node="counts" aria-pressed="false">Audit counts</button>
+        <button type="button" class="flow-input" data-flow-node="snapshots" aria-pressed="false">Platform snapshots</button>
+        <button type="button" class="flow-input" data-flow-node="site" aria-pressed="false">Second-site feed</button>
+      </div></div>
+      <div class="arch-stage flow-shared"><span class="flow-stage-label">02 / Shared tables</span><div class="arch-stage-content"><strong>One structured record</strong><p>Defined fields, statuses and duplicate checks keep inputs aligned across shifts.</p><span class="stage-tag">Shared state</span></div></div>
+      <div class="arch-stage flow-reconcile"><span class="flow-stage-label">03 / Reconcile &amp; route</span><div class="arch-stage-content"><strong>Match, compare, decide</strong><p>Exact matches proceed. Uncertain matches carry a reason into human review.</p><span class="stage-tag">Human control</span></div></div>
+      <div class="arch-stage flow-outputs"><span class="flow-stage-label">04 / Outputs</span><div class="flow-output-list"><div><strong>Reports</strong><span>Traceable work</span></div><div><strong>Review queue</strong><span>Exceptions visible</span></div><div><strong>Decision support</strong><span>Feeds Case 02</span></div></div></div>
+    </div>
+  </div>
+  <div class="workflow-detail" aria-live="polite" aria-atomic="true"><span class="eyebrow">Selected workflow</span><h3 data-flow-title>Service requests</h3><p data-flow-description>Requests become structured records before matching or action occurs.</p><p class="workflow-note">Diagram uses generic labels. No client data or system screenshots are shown.</p></div>
+  <div class="principles-grid"><div><h3>Tables are contracts</h3><p>Each flow reads and writes defined fields, so changes can be traced across the chain.</p></div><div><h3>Imports are idempotent</h3><p>Duplicate protection lets an export be processed again without doubling the work.</p></div><div><h3>Uncertainty is reviewed</h3><p>Exact matches proceed automatically. Ambiguous records enter a human review queue.</p></div><div><h3>Actions are auditable</h3><p>A full log records what changed, when it changed and what still needs a decision.</p></div></div>
+</div></section>
+<section class="case-section" id="data-lifecycle"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Data lifecycle</span><h2>Nothing reaches a master table unchecked.</h2></div><div class="case-section-body reveal"><p class="lead">Every incoming file is validated before it touches a master table.</p><p>Valid files are archived by month. Invalid ones go to a rejected folder with the reason, so a broken export never becomes a wrong number. Downstream tools read the master tables from a copy and never write to them.</p></div></div></section>
+<section class="case-section" id="record-matching"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Record matching</span><h2>One part, several codes, no false merges.</h2></div><div class="case-section-body reveal"><p class="lead">The same part reached each system under different codes: prefixes, ownership markers and suffixes for reworked parts.</p><p>I defined matching rules with explicit exceptions, so records that only look alike are never merged. The platform feeds a decision-support application, described in <a href="decision-support-application.html">Case 02</a>.</p></div></div></section>
+<section class="case-section results-section section-navy" id="results"><div class="shell">
+  <div class="results-heading reveal"><span class="section-number">Results</span><h2>Routine work moved; decisions stayed visible.</h2></div>
+  <div class="results-grid reveal"><div><strong>48–66 h</strong><span>Manual-equivalent work automated each month</span></div><div><strong>8</strong><span>Event-driven workflows</span></div><div><strong>2</strong><span>Processes that were not feasible by hand</span></div><div><strong>$0</strong><span>Additional software spend</span></div></div>
+  <div class="results-copy"><p class="lead">The workflows cover 48–66 hours a month of manual-equivalent work, based on my time estimates across 10 processes. Two of those processes were not feasible manually before.</p><p>My recommendations on the automated model, request management and purchasing were adopted by the program’s executive sponsor. Teams in other provinces now ask for consultations on the approach.</p></div>
+</div></section>
+<section class="case-section" id="strategy"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Strategy</span><h2>Stabilize, harden, migrate, scale.</h2></div><div class="case-section-body reveal"><p class="lead">The pattern is reusable: validated intake, a master log with statuses, reconciliation and exceptions, decision support, then a measured pilot.</p><p>I would stabilize the current flows, harden their controls, migrate them when a supported platform is available and scale the pattern only after the pilot shows dependable results.</p></div></div></section>
+<section class="case-next"><div class="shell"><div class="case-inquiry"><div><h2>Discuss a technical delivery role</h2><p>For technical project management, delivery and operations roles, contact me directly. Full CV and references are available on request.</p></div><a class="button" href="mailto:pavlomalairov@gmail.com?subject=Project%20Management%20Opportunity" data-analytics-event="discuss_opportunity_click" data-analytics-location="automation_case">Discuss an opportunity</a></div><div class="case-next-grid"><a class="next-link" href="../index.html#work" data-preserve-ref=""><span>Return</span><strong>Selected work</strong></a><a class="next-link" href="decision-support-application.html" data-preserve-ref=""><span>Next case</span><strong>Shipping a Decision-Support Application →</strong></a></div></div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-grid"><p>© 2026 Pavlo Malairov, PMP.</p><div class="footer-links"><a href="../privacy.html" data-preserve-ref="">Privacy</a></div></div></footer>
+<script defer src="../js/site.js?v=79"></script>
+</body>
+</html>
