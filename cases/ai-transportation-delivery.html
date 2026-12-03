@@ -1,202 +1,67 @@
 <!DOCTYPE html>
-
-<html data-build="v77-business-delivery" lang="en">
+<html lang="en-CA" data-build="v80">
 <head>
 <meta charset="utf-8"/>
-<meta content="v77-business-delivery" name="build-version"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="v80" name="build-version"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>From Technical Concept to Accepted Product | Pavlo Malairov, PMP</title>
-<meta content="An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. I ran delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance." name="description"/>
-<link href="https://malairov.github.io/cases/ai-transportation-delivery.html" rel="canonical"/>
-<meta content="index,follow" name="robots"/>
-<meta content="article" property="og:type"/>
-<meta content="From Technical Concept to Accepted Product | Pavlo Malairov, PMP" property="og:title"/>
-<meta content="An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. I ran delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance." property="og:description"/>
-<meta content="https://malairov.github.io/cases/ai-transportation-delivery.html" property="og:url"/>
-<meta content="https://malairov.github.io/assets/og-ai.png" property="og:image"/>
-<meta content="AI transportation product delivery case study" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<script data-js-class="true">
-      document.documentElement.classList.add("js");
-    </script>
-<meta content="Pavlo Malairov" name="author"/>
-<meta content="#f4f0e7" name="theme-color"/>
-<meta content="light" name="color-scheme"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
-<meta content="Pavlo Malairov, PMP" property="og:site_name"/>
-<meta content="en_CA" property="og:locale"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="From Technical Concept to Accepted Product | Pavlo Malairov, PMP" name="twitter:title"/>
-<meta content="An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. I ran delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance." name="twitter:description"/>
-<meta content="AI transportation product delivery case study" name="twitter:image:alt"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/apple-touch-icon.png" rel="apple-touch-icon"/>
-<meta content="https://malairov.github.io/assets/og-ai.png" name="twitter:image"/>
-<meta content="image/png" property="og:image:type"/>
-<link href="../css/site.css?v=79" rel="stylesheet"/>
-<script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "CreativeWork",
-        "headline": "From Technical Concept to Accepted Product",
-        "author": {
-          "@type": "Person",
-          "name": "Pavlo Malairov"
-        },
-        "url": "https://malairov.github.io/cases/ai-transportation-delivery.html",
-        "description": "An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. I ran delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance.",
-        "dateModified": "2026-12-03",
-        "inLanguage": "en-CA",
-        "image": "https://malairov.github.io/assets/og-ai.png",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://malairov.github.io/cases/ai-transportation-delivery.html"
-        }
-      }
-    </script>
-<style id="business-delivery-overrides">
-.business-delivery-case .case-hero h1 { max-width: 980px; }
-.business-delivery-case .case-hero .lede { max-width: 860px; }
-.delivery-system {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 28px;
-}
-.delivery-step {
-  position: relative;
-  border: 1px solid var(--rule, #d6d0c5);
-  background: var(--paper-soft, #f8f5ee);
-  padding: 22px 20px 20px;
-  min-height: 185px;
-}
-.delivery-step .step-no,
-.business-flow .flow-no {
-  display: block;
-  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 11px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--brass, #8d6f3e);
-  margin-bottom: 12px;
-}
-.delivery-step h3 { margin: 0 0 9px; }
-.delivery-step p { margin: 0; }
-.delivery-step .output {
-  display: block;
-  margin-top: 16px;
-  padding-top: 12px;
-  border-top: 1px solid var(--rule, #d6d0c5);
-  font-size: 13px;
-  color: var(--ink-soft, #4f4b44);
-}
-.business-flow {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 10px;
-  margin: 30px 0 10px;
-}
-.business-flow .flow-step {
-  border-top: 2px solid var(--brass, #8d6f3e);
-  padding: 15px 12px 12px 0;
-}
-.business-flow h3 { font-size: 16px; margin: 0 0 7px; }
-.business-flow p { font-size: 14px; margin: 0; }
-.signal-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1px;
-  background: var(--rule, #d6d0c5);
-  border: 1px solid var(--rule, #d6d0c5);
-  margin-top: 26px;
-}
-.signal-strip article {
-  background: var(--paper, #fffdf8);
-  padding: 18px;
-}
-.signal-strip strong { display: block; margin-bottom: 5px; }
-.value-chain {
-  margin-top: 32px;
-  padding: 24px;
-  border-left: 3px solid var(--brass, #8d6f3e);
-  background: var(--paper-soft, #f8f5ee);
-}
-.value-chain strong { display:block; margin-bottom:8px; }
-@media (max-width: 900px) {
-  .delivery-system { grid-template-columns: 1fr 1fr; }
-  .business-flow { grid-template-columns: 1fr 1fr; }
-  .signal-strip { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 620px) {
-  .delivery-system, .business-flow, .signal-strip { grid-template-columns: 1fr; }
-  .delivery-step { min-height: auto; }
-}
-</style></head>
-<body class="case-page ai-case business-delivery-case portfolio-case case-two" data-analytics-page="case-business-delivery-ai">
+<meta name="description" content="An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. Delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance."/>
+<link rel="canonical" href="https://malairov.github.io/cases/ai-transportation-delivery.html"/>
+<meta name="robots" content="index,follow"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="From Technical Concept to Accepted Product | Pavlo Malairov, PMP"/>
+<meta property="og:description" content="An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. Delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance."/>
+<meta property="og:url" content="https://malairov.github.io/cases/ai-transportation-delivery.html"/>
+<meta property="og:image" content="https://malairov.github.io/assets/og-ai.png"/>
+<meta property="og:image:alt" content="AI product delivery case study"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:site_name" content="Pavlo Malairov, PMP"/>
+<meta property="og:locale" content="en_CA"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="From Technical Concept to Accepted Product | Pavlo Malairov, PMP"/>
+<meta name="twitter:description" content="An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. Delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance."/>
+<meta name="twitter:image" content="https://malairov.github.io/assets/og-ai.png"/>
+<meta name="author" content="Pavlo Malairov"/>
+<meta name="theme-color" content="#f4f0e7"/>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"/>
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"/>
+<link rel="stylesheet" href="../css/site.css?v=80"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "headline": "From Technical Concept to Accepted Product", "author": {"@type": "Person", "name": "Pavlo Malairov"}, "url": "https://malairov.github.io/cases/ai-transportation-delivery.html", "description": "An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. Delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance.", "dateModified": "2026-12-03", "inLanguage": "en-CA", "image": "https://malairov.github.io/assets/og-ai.png", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://malairov.github.io/cases/ai-transportation-delivery.html"}}</script>
+</head>
+<body class="case-page automation-case flagship flag-three" data-analytics-page="case-business-delivery-ai">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<div class="shell header-inner">
-<a aria-label="Pavlo Malairov portfolio home" class="brand" href="../index.html"><span aria-hidden="true" class="brand-mark">PM</span><span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical Project Manager · Delivery &amp; Operations</span></span></a>
-<nav aria-label="Primary navigation" class="nav-links" id="primaryNav">
-<a aria-current="location" href="../index.html#work">Selected work</a><a href="../index.html#skills">Skills</a><a href="../index.html#approach">Approach</a><a href="../index.html#background">Background</a><a class="mobile-nav-only" href="../index.html#contact">Contact</a>
-</nav>
-<div class="header-actions">
-<a class="button button-secondary desktop-only" href="../index.html#contact">Contact</a><button aria-controls="primaryNav" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" type="button">
-<span></span>
-</button>
-</div>
-</div>
-<div aria-hidden="true" class="reading-progress"><span></span></div>
-</header>
-<main id="main" tabindex="-1" class="story-main">
-<section class="case-hero"><div class="shell"><nav class="case-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../index.html#work">Selected work</a></li><li aria-current="page">Product delivery</li></ol></nav>
-<div class="case-hero-grid"><div class="case-hero-copy reveal"><span class="eyebrow">Case 03 · AI product delivery · SmartC · Jul 2022 – Apr 2025</span><h1>From Technical Concept to Accepted Product</h1><p class="lede">An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. I ran delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance.</p></div><aside class="case-hero-aside story-hero-aside reveal"><span>The acceptance test</span><p>Product performance had to hold outdoors, through glare, wind and winter.</p></aside></div></div></section>
-<section class="proof-bar story-figures" aria-label="Case figures"><div class="shell story-figures-grid">
-<div class="story-figure story-figure-lead"><strong>3</strong><span>sequential products</span></div>
-<div class="story-figure"><strong>~7 → ~11</strong><span>team</span></div>
-<div class="story-figure"><strong>3</strong><span>phase-1 change requests rejected</span></div>
-<div class="story-figure story-figure-label"><span>Field scope</span><strong>One-city pilot</strong></div>
-<div class="story-figure story-figure-label"><span>Delivery method</span><strong>MS Project → Jira Scrum</strong></div>
-<div class="story-figure story-figure-label"><span>Decision rhythm</span><strong>Weekly sponsor decisions</strong></div>
-</div><p class="shell story-context"><strong>Company-level context:</strong> SmartC, a smart-city and AI-enabled infrastructure company: 490+ projects across 57 cities (company-level figures).</p></section>
-<section class="case-visual-section story-visual" aria-labelledby="case02-visual-title"><div class="shell"><div class="story-heading reveal"><span class="section-number">Delivery path</span><h2 id="case02-visual-title">A stability gate protected the field pilot.</h2></div>
-<div class="case-map reveal" role="img" aria-label="Requirements flow through integrated planning, a firmware-stability gate, a one-city field pilot and sponsor acceptance">
-<div class="case-map-node"><span>Define</span><strong>Requirements</strong><small>Hardware baseline</small></div>
-<div class="case-map-node"><span>Coordinate</span><strong>Integrated plan</strong><small>Cross-team dependencies</small></div>
-<div class="case-map-node"><span>Gate</span><strong>Firmware stability</strong><small>Before field calibration</small></div>
-<div class="case-map-node"><span>Validate</span><strong>Field pilot</strong><small>Root-cause learning</small></div>
-<div class="case-map-node"><span>Accept</span><strong>Sponsor decision</strong><small>Product baseline</small></div>
-</div></div></section>
-<section class="story-section "><div class="shell"><div class="story-heading reveal"><span class="section-number">Starting point</span><h2>Specialist work needed one delivery view.</h2></div><div class="story-content reveal"><ul class="story-bullets"><li>Hardware, firmware, computer vision, installation and QA all moved at different speeds.</li><li>Field problems mixed real product defects with conditions at one site.</li><li>Sponsors needed one clear view to make decisions.</li></ul></div></div></section>
-<section class="story-section story-steps-section"><div class="shell"><div class="story-heading reveal"><span class="section-number">What I did</span><h2>Made the plan, gate and decisions visible.</h2></div><div class="story-content reveal"><ul class="story-steps"><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="5" y="6" width="22" height="21" rx="2"/><path d="M5 12h22M11 4v5M21 4v5M10 18h5M10 22h11"/></svg><p><strong>One integrated plan.</strong> Phase 1 ran on MS Project with a fixed hardware baseline. When the work became iterative in phases 2–3, I moved the team to Scrum in Jira.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 5h20v22H6zM11 17l4 4 7-9"/></svg><p><strong>A firmware-stability gate.</strong> Field calibration could not start until firmware passed its stability check. When firmware problems appeared, the delay stayed inside one phase instead of forcing a full restart.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 7h18v18H7zM11 12h10M11 17h7M11 22h4"/><path d="M21 19v6M18 22h6"/></svg><p><strong>Change control that protected the plan.</strong> Every change request went to a board of the CEO and commercial sponsors with its impact on scope, cost, schedule and risk. Three phase-1 requests were rejected on my recommendation. One example: adding a projection feature mid-phase. Another, a heated strip for winter, was rejected and logged as a residual risk.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="8"/><path d="m20 20 7 7M11 14h6M14 11v6"/></svg><p><strong>Field issues traced, not patched.</strong> LED sign glare, wind moving the cameras and winter conditions were each traced to a root cause. I separated product defects from one-site conditions, so a local fix did not quietly change the product baseline.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 7h20v20H6zM11 12h9M11 18l2 2 4-4M20 20h3"/></svg><p><strong>Weekly sponsor decisions.</strong> Each week sponsors got the same short package: current state, risks, impact, options and the decision needed.</p></li></ul></div></div></section>
-<section class="story-results section-navy" id="results"><div class="shell"><div class="story-heading reveal"><span class="section-number">Results</span><h2>From technical concept to sponsor acceptance.</h2></div><div class="story-result-figures story-result-outcomes reveal"><div><strong>Three products</strong><span>delivered in sequence</span></div><div><strong>Phase-1 scope</strong><span>held through change control</span></div><div><strong>Sponsor acceptance</strong><span>after field validation</span></div></div>
-<ul class="story-results-list reveal"><li>Three products delivered in sequence: an AI road-safety system, an equipment-monitoring platform and a computer-vision violation-detection module</li><li>One-city pilot taken through validation to sponsor acceptance</li><li>Phase-1 scope held: three low-value change requests rejected with their impact documented</li><li>Team grew from about 7 to about 11 without losing the weekly decision rhythm</li><li>Title, dates and all three projects confirmed by the employer in a signed verification letter, available on request</li></ul></div></section>
-<section class="story-callout section-navy"><div class="shell reveal"><span class="section-number">What I learned</span><h2>A gate is only useful if people believe it will hold.</h2><p>The first time the firmware gate stopped calibration, there was pressure to skip it. Holding it saved more time than it cost, and after that the team planned around it.</p></div></section>
-<section class="case-next">
-<div class="shell case-inquiry">
-<div>
-<h2>Discuss a technical delivery role</h2>
-<p>For technical project management, delivery and operations roles, contact me directly. Full CV and references are available on request.</p>
-</div>
-<a class="button button-secondary" data-analytics-case="ai" data-analytics-event="discuss_opportunity_click" data-analytics-location="case_cta" href="mailto:pavlomalairov@gmail.com?subject=Project%20Management%20Opportunity">Discuss an opportunity</a>
-</div>
-<div class="shell case-next-grid">
-<a class="next-link" data-analytics-case="application" data-analytics-event="previous_case_navigation" data-analytics-location="case_navigation" data-preserve-ref="" href="decision-support-application.html"><span>Previous case</span><strong>← Shipping a Decision-Support Application</strong></a>
-
-<a class="next-link" data-analytics-case="llm" data-analytics-event="next_case_navigation" data-analytics-location="case_navigation" data-preserve-ref="" href="local-llm-application.html"><span>Next case</span><strong>AI-Assisted Build: A Local LLM Application →</strong></a>
-
-</div>
-</section>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" aria-label="Pavlo Malairov portfolio home" href="../index.html"><span aria-hidden="true" class="brand-mark">PM</span><span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical Project Manager · Delivery &amp; Operations</span></span></a>
+<nav class="nav-links" id="primaryNav" aria-label="Primary navigation"><a aria-current="location" href="../index.html#work">Selected work</a><a href="../index.html#skills">Skills</a><a href="../index.html#approach">Approach</a><a href="../index.html#background">Background</a><a class="mobile-nav-only" href="../index.html#contact">Contact</a></nav>
+<div class="header-actions"><a class="button button-secondary desktop-only" href="../index.html#contact">Contact</a><button type="button" class="menu-toggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Open navigation menu"><span></span></button></div>
+</div><div aria-hidden="true" class="reading-progress"><span></span></div></header>
+<main id="main" tabindex="-1">
+<section class="case-hero"><div class="shell">
+<nav class="case-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../index.html#work">Selected work</a></li><li aria-current="page">AI product delivery</li></ol></nav>
+<div class="case-hero-grid"><div class="case-hero-copy reveal"><span class="eyebrow">Case 03 · AI product delivery · SmartC · Jul 2022 – Apr 2025</span><h1>From Technical Concept to Accepted Product</h1><p class="lede">An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter. I ran delivery across hardware, firmware, software and field teams, from requirements to sponsor acceptance, then delivered two more products in sequence.</p></div>
+<aside class="case-hero-aside reveal" aria-label="Case facts"><ul class="case-fact-list"><li><strong>Role</strong><span>Project Manager, SmartC</span></li><li><strong>Period</strong><span>July 2022 – April 2025</span></li><li><strong>Team</strong><span>~7 → ~11 across hardware, firmware, computer vision, installation and QA</span></li><li><strong>Governance</strong><span>Change board of the CEO and commercial sponsors; weekly sponsor decisions</span></li><li><strong>Tools</strong><span>MS Project, then Jira (Scrum)</span></li></ul></aside></div>
+</div></section>
+<div class="case-context-bar" aria-label="Case constraints"><div class="shell"><span>Outdoor field conditions</span><span>Hardware, software and field</span><span>Sponsor acceptance as the gate</span></div></div>
+<section class="flagship-figures" aria-label="Key figures"><div class="shell"><div><strong>3</strong><span>products delivered in sequence</span></div><div><strong>~7 → ~11</strong><span>team, with the weekly rhythm kept</span></div><div><strong>3</strong><span>phase-1 change requests rejected, impact documented</span></div></div></section>
+<section class="case-section " id="context"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Context</span><h2>Specialist work needed one delivery view.</h2></div><div class="case-section-body reveal"><p class="lead">An AI pedestrian-warning system had to work outdoors in a real city, through glare, wind and winter.</p><p>Hardware, firmware, computer vision, installation and QA all moved at different speeds. Field problems mixed real product defects with conditions at one site, and sponsors needed one clear view to make decisions.</p></div></div></section>
+<section class="case-section " id="role"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">My role</span><h2>Delivery across disciplines I did not engineer.</h2></div><div class="case-section-body reveal"><p class="lead">I owned the plan, the gates and the decision flow. The engineering itself belonged to the specialist teams.</p></div></div><div class="role-split reveal"><div><h3>What I owned</h3><ul><li>Integrated plan and delivery method</li><li>Change control and impact analysis</li><li>Stability gate criteria before field work</li><li>Field issue triage: product defect or site condition</li><li>Weekly sponsor decision package</li></ul></div><div class="role-others"><h3>Decided or delivered by others</h3><ul><li>CEO and commercial sponsors: change decisions and acceptance</li><li>Engineering leads: hardware, firmware and computer vision design</li><li>Field team: installation and calibration</li><li>QA: test execution</li></ul></div></div></div></section>
+<section class="case-section " id="timeline"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">Timeline</span><h2>Three products, delivered in sequence.</h2></div></div><figure class="artifact reveal"><div class="gantt" role="img" aria-label="Phase timeline: phase 1 from July 2022 to November 2024, phase 2 from November 2024 to February 2025, phase 3 from February to April 2025; MS Project for phase 1, Jira Scrum for phases 2 and 3">
+<div class="gantt-scale"><div></div><div><span style="left:2%">Jul 2022</span><span style="left:18.18%">Jan 2023</span><span style="left:54.55%">Jan 2024</span><span style="left:90.91%">Jan 2025</span></div></div>
+<div class="gantt-row"><div class="gantt-label"><strong>Phase 1</strong>Pedestrian-warning system, hardware and software</div><div class="gantt-track"><div class="gantt-bar" style="left:0;width:84.85%">Jul 2022 – Nov 2024 · field pilot to sponsor acceptance</div></div></div>
+<div class="gantt-row"><div class="gantt-label"><strong>Phase 2</strong>Equipment-monitoring platform</div><div class="gantt-track"><div class="gantt-bar p2" style="left:84.85%;width:9.09%" title="Nov 2024 – Feb 2025">P2</div></div></div>
+<div class="gantt-row"><div class="gantt-label"><strong>Phase 3</strong>Violation-detection module</div><div class="gantt-track"><div class="gantt-bar p3" style="left:93.94%;width:6.06%" title="Feb – Apr 2025">P3</div></div></div>
+<div class="gantt-row"><div class="gantt-label"><strong>Method</strong>Planning and tracking</div><div class="gantt-track"><div class="gantt-bar method" style="left:0;width:84.85%">MS Project · fixed hardware baseline</div><div class="gantt-bar method" style="left:84.85%;width:15.15%">Jira</div></div></div>
+</div><figcaption class="artifact-caption">Phase 2: Nov 2024 – Feb 2025. Phase 3: Feb – Apr 2025. Dates as confirmed in the employer's signed verification letter.</figcaption></figure></div></section>
+<section class="case-section " id="decisions"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">Key decisions</span><h2>What I chose, and what I turned down.</h2></div></div><table class="decision-table reveal"><thead><tr><th>Decision</th><th>Options considered</th><th>Chosen, and why</th></tr></thead><tbody><tr><td>Delivery method</td><td data-label="Options considered"><span class="rejected">One plan style for all phases</span><br/><span class="chosen">✓ MS Project for phase 1, Scrum in Jira for phases 2–3</span></td><td data-label="Chosen, and why">Phase 1 had a fixed hardware baseline. Once the work became iterative, a sprint rhythm fitted better.</td></tr><tr><td>Field calibration start</td><td data-label="Options considered"><span class="rejected">Calibrate while firmware fixes continue</span><br/><span class="chosen">✓ Gate calibration on firmware stability</span></td><td data-label="Chosen, and why">When firmware problems appeared, the delay stayed inside one phase instead of forcing a full restart.</td></tr><tr><td>Projection feature, mid-phase</td><td data-label="Options considered"><span class="rejected">Accept into phase 1</span><br/><span class="chosen">✓ Reject, with impact documented</span></td><td data-label="Chosen, and why">Rejected by the change board on my recommendation, with its impact on scope, cost, schedule and risk on record.</td></tr><tr><td>Heated strip for winter</td><td data-label="Options considered"><span class="rejected">Add to scope</span><br/><span class="chosen">✓ Reject and log as a residual risk</span></td><td data-label="Chosen, and why">Winter performance stayed visible as a known risk instead of a silent scope change.</td></tr></tbody></table></div></section>
+<section class="case-section section-navy" id="governance"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">Governance</span><h2>The same five fields, every week.</h2></div><div class="case-section-body reveal"><p class="lead">Sponsors got one short package each week. Every change request also went to a board of the CEO and commercial sponsors with its impact on scope, cost, schedule and risk.</p></div></div><div class="pack reveal" aria-label="Weekly sponsor decision package"><div><b>Current state</b><span>Progress against the integrated plan and the status of each gate.</span></div><div><b>Risks</b><span>New and changed risks, each with an owner and a response.</span></div><div><b>Impact</b><span>What each open issue does to scope, cost, schedule and risk.</span></div><div><b>Options</b><span>Two or three ways forward, with the trade-off of each.</span></div><div><b>Decision needed</b><span>One clear ask, so the meeting ends with a decision.</span></div></div></div></section>
+<section class="case-section " id="field"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Field issues</span><h2>Traced to a root cause, not patched on site.</h2></div><div class="case-section-body reveal"><p class="lead">LED sign glare, wind moving the cameras and winter conditions were each traced to a root cause.</p><p>I separated product defects from one-site conditions, so a local fix did not quietly change the product baseline. Winter performance, after the heated-strip request was rejected, stayed on the risk log where sponsors could see it at acceptance.</p></div></div></section>
+<section class="case-section results-section section-navy" id="results"><div class="shell"><div class="results-heading reveal"><span class="section-number">Results</span><h2>From technical concept to sponsor acceptance.</h2></div><div class="results-grid reveal"><div><strong>3</strong><span>Products delivered in sequence</span></div><div><strong>~7 → ~11</strong><span>Team, with the weekly rhythm kept</span></div><div><strong>3</strong><span>Phase-1 change requests rejected, impact documented</span></div><div><strong>Accepted</strong><span>By sponsors after field validation</span></div></div><div class="results-copy"><p class="lead">Three products delivered in sequence: an AI road-safety system, an equipment-monitoring platform and a computer-vision violation-detection module.</p><p>Title, dates and all three projects are confirmed by the employer in a signed verification letter, available on request. Company-level context: SmartC, a smart-city and AI-enabled infrastructure company, 490+ projects across 57 cities.</p></div></div></section>
+<section class="case-section " id="reflection"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">What I learned</span><h2>A gate is only useful if people believe it will hold.</h2></div><div class="case-section-body reveal"><p>The first time the firmware gate stopped calibration, there was pressure to skip it. Holding it saved more time than it cost, and after that the team planned around it.</p></div></div></section>
+<section class="case-next"><div class="shell"><div class="case-inquiry"><div><h2>Discuss a technical delivery role</h2><p>For technical project management, delivery and operations roles, contact me directly. Full CV and references are available on request.</p></div><a class="button" href="mailto:pavlomalairov@gmail.com?subject=Project%20Management%20Opportunity" data-analytics-event="discuss_opportunity_click" data-analytics-location="case-business-delivery-ai">Discuss an opportunity</a></div><div class="case-next-grid"><a class="next-link" href="decision-support-application.html"><span>Previous case</span><strong>← Shipping a Decision-Support Application</strong></a><a class="next-link" href="../index.html#work"><span>Return</span><strong>Selected work</strong></a></div></div></section>
 </main>
-<footer class="site-footer">
-<div class="shell footer-grid">
-<p>© 2026 Pavlo Malairov, PMP.</p>
-<div class="footer-links">
-<a data-analytics-event="privacy_link_click" data-analytics-location="footer" data-preserve-ref="" href="../privacy.html">Privacy</a>
-</div>
-</div>
-</footer>
-<script defer="" src="../js/site.js?v=79"></script>
+<footer class="site-footer"><div class="shell footer-grid"><p>© 2026 Pavlo Malairov, PMP.</p><div class="footer-links"><a href="../privacy.html">Privacy</a></div></div></footer>
+<script defer src="../js/site.js?v=80"></script>
 </body>
 </html>

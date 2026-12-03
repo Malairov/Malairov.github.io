@@ -1,129 +1,82 @@
 <!DOCTYPE html>
-<html lang="en" data-build="v79">
+<html lang="en-CA" data-build="v80">
 <head>
 <meta charset="utf-8"/>
-<meta content="v79" name="build-version"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="v80" name="build-version"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Shipping a Decision-Support Application | Pavlo Malairov, PMP</title>
-<meta content="A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use." name="description"/>
-<link href="https://malairov.github.io/cases/decision-support-application.html" rel="canonical"/>
-<meta content="index,follow" name="robots"/>
-<meta content="article" property="og:type"/>
-<meta content="Shipping a Decision-Support Application | Pavlo Malairov, PMP" property="og:title"/>
-<meta content="A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use." property="og:description"/>
-<meta content="https://malairov.github.io/cases/decision-support-application.html" property="og:url"/>
-<meta content="https://malairov.github.io/assets/og-app.png" property="og:image"/>
-<meta content="Decision-support application delivery case study" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Pavlo Malairov" name="author"/>
-<meta content="#f4f0e7" name="theme-color"/>
-<meta content="light" name="color-scheme"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
-<meta content="Pavlo Malairov, PMP" property="og:site_name"/>
-<meta content="en_CA" property="og:locale"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="Shipping a Decision-Support Application | Pavlo Malairov, PMP" name="twitter:title"/>
-<meta content="A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use." name="twitter:description"/>
-<meta content="Decision-support application delivery case study" name="twitter:image:alt"/>
-<meta content="https://malairov.github.io/assets/og-app.png" name="twitter:image"/>
-<meta content="image/png" property="og:image:type"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="../css/site.css?v=79" rel="stylesheet"/>
+<meta name="description" content="A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use."/>
+<link rel="canonical" href="https://malairov.github.io/cases/decision-support-application.html"/>
+<meta name="robots" content="index,follow"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="Shipping a Decision-Support Application | Pavlo Malairov, PMP"/>
+<meta property="og:description" content="A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use."/>
+<meta property="og:url" content="https://malairov.github.io/cases/decision-support-application.html"/>
+<meta property="og:image" content="https://malairov.github.io/assets/og-app.png"/>
+<meta property="og:image:alt" content="Decision-support application case study"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:site_name" content="Pavlo Malairov, PMP"/>
+<meta property="og:locale" content="en_CA"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Shipping a Decision-Support Application | Pavlo Malairov, PMP"/>
+<meta name="twitter:description" content="A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use."/>
+<meta name="twitter:image" content="https://malairov.github.io/assets/og-app.png"/>
+<meta name="author" content="Pavlo Malairov"/>
+<meta name="theme-color" content="#f4f0e7"/>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"/>
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"/>
+<link rel="stylesheet" href="../css/site.css?v=80"/>
 <script>document.documentElement.classList.add("js");</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CreativeWork",
-  "headline": "Shipping a Decision-Support Application",
-  "author": {
-    "@type": "Person",
-    "name": "Pavlo Malairov"
-  },
-  "url": "https://malairov.github.io/cases/decision-support-application.html",
-  "description": "A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use.",
-  "dateModified": "2026-12-03",
-  "inLanguage": "en-CA",
-  "image": "https://malairov.github.io/assets/og-app.png",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://malairov.github.io/cases/decision-support-application.html"
-  }
-}
-</script>
-<style id="business-delivery-overrides">
-.business-delivery-case .case-hero h1 { max-width: 980px; }
-.business-delivery-case .case-hero .lede { max-width: 880px; }
-</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "headline": "Shipping a Decision-Support Application", "author": {"@type": "Person", "name": "Pavlo Malairov"}, "url": "https://malairov.github.io/cases/decision-support-application.html", "description": "A weekly purchasing decision moved from a 14-tab spreadsheet to a tested decision-support application: Monte Carlo model, 122 release-gating tests, automatic rollback and weekly production use.", "dateModified": "2026-12-03", "inLanguage": "en-CA", "image": "https://malairov.github.io/assets/og-app.png", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://malairov.github.io/cases/decision-support-application.html"}}</script>
 </head>
-<body class="case-page business-delivery-case portfolio-case case-app" data-analytics-page="case-decision-support-application">
+<body class="case-page automation-case flagship flag-two" data-analytics-page="case-decision-support-application">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="shell header-inner">
-    <a aria-label="Pavlo Malairov portfolio home" class="brand" href="../index.html">
-      <span aria-hidden="true" class="brand-mark">PM</span>
-      <span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical Project Manager · Delivery &amp; Operations</span></span>
-    </a>
-    <nav aria-label="Primary navigation" class="nav-links" id="primaryNav">
-      <a aria-current="location" href="../index.html#work">Selected work</a>
-      <a href="../index.html#skills">Skills</a>
-      <a href="../index.html#approach">Approach</a>
-      <a href="../index.html#background">Background</a>
-      <a class="mobile-nav-only" href="../index.html#contact">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <a class="button button-secondary desktop-only" href="../index.html#contact">Contact</a>
-      <button aria-controls="primaryNav" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" type="button"><span></span></button>
-    </div>
-  </div>
-  <div aria-hidden="true" class="reading-progress"><span></span></div>
-</header>
-<main id="main" tabindex="-1" class="story-main">
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" aria-label="Pavlo Malairov portfolio home" href="../index.html"><span aria-hidden="true" class="brand-mark">PM</span><span class="brand-copy"><strong>Pavlo Malairov, PMP</strong><span>Technical Project Manager · Delivery &amp; Operations</span></span></a>
+<nav class="nav-links" id="primaryNav" aria-label="Primary navigation"><a aria-current="location" href="../index.html#work">Selected work</a><a href="../index.html#skills">Skills</a><a href="../index.html#approach">Approach</a><a href="../index.html#background">Background</a><a class="mobile-nav-only" href="../index.html#contact">Contact</a></nav>
+<div class="header-actions"><a class="button button-secondary desktop-only" href="../index.html#contact">Contact</a><button type="button" class="menu-toggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Open navigation menu"><span></span></button></div>
+</div><div aria-hidden="true" class="reading-progress"><span></span></div></header>
+<main id="main" tabindex="-1">
 <section class="case-hero"><div class="shell">
 <nav class="case-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../index.html#work">Selected work</a></li><li aria-current="page">Application delivery</li></ol></nav>
-<div class="case-hero-grid"><div class="case-hero-copy reveal"><span class="eyebrow">Case 02 · Application delivery · Release management</span><h1>Shipping a Decision-Support Application</h1><p class="lede">A weekly purchasing decision ran on a 14-tab spreadsheet that five or more people updated by hand. I designed and delivered a local web application with AI coding assistants that makes the recommendation, shows its reasons and is released only when its tests pass.</p></div><aside class="case-hero-aside story-hero-aside reveal"><span>The release rule</span><p>No version ships unless every test passes. If a test fails after an update, the tool rolls itself back.</p></aside></div></div></section>
-<section class="proof-bar story-figures" aria-label="Case figures"><div class="shell story-figures-grid">
-<div class="story-figure story-figure-lead"><strong>122</strong><span>automated tests gate every release</span></div>
-<div class="story-figure"><strong>4,000</strong><span>Monte Carlo scenarios per record</span></div>
-<div class="story-figure"><strong>3</strong><span>users with editor and viewer roles</span></div>
-<div class="story-figure"><strong>2</strong><span>sites on one tool</span></div>
-<div class="story-figure"><strong>~5h → ~30m</strong><span>weekly planning cycle</span></div>
+<div class="case-hero-grid"><div class="case-hero-copy reveal"><span class="eyebrow">Case 02 · Application delivery · Release management</span><h1>Shipping a Decision-Support Application</h1><p class="lede">A weekly purchasing decision ran on a 14-tab spreadsheet that five or more people updated by hand. I designed and delivered a local web application with AI coding assistants that makes the recommendation, shows its reasons and is released only when its tests pass.</p></div>
+<aside class="case-hero-aside reveal" aria-label="Case facts"><ul class="case-fact-list"><li><strong>Role</strong><span>Product owner and delivery lead; built with AI coding assistants</span></li><li><strong>Period</strong><span>October 2026 – present</span></li><li><strong>Users</strong><span>3, with editor and viewer roles, across 2 sites</span></li><li><strong>Stack</strong><span>Python (pandas, numpy, openpyxl), local web UI, unittest</span></li><li><strong>Inputs</strong><span>Platform reports and the master tables from Case 01</span></li></ul></aside></div>
 </div></section>
-<section class="case-visual-section story-visual" aria-labelledby="case02-visual-title"><div class="shell">
-<div class="story-heading reveal"><span class="section-number">Release path</span><h2 id="case02-visual-title">A recommendation is trusted only after it is tested.</h2></div>
-<div class="case-map reveal" role="img" aria-label="Platform data is read from copies, run through a Monte Carlo model, gated by 122 tests, compared with a recorded baseline and then used for weekly decisions">
-<div class="case-map-node"><span>Input</span><strong>Platform tables</strong><small>Read from copies only</small></div>
-<div class="case-map-node"><span>Model</span><strong>Monte Carlo</strong><small>Reason and risk per record</small></div>
-<div class="case-map-node"><span>Gate</span><strong>122 tests</strong><small>Rollback on failure</small></div>
-<div class="case-map-node"><span>Pilot</span><strong>Recorded baseline</strong><small>Evidence before reliance</small></div>
-<div class="case-map-node"><span>Use</span><strong>Weekly decisions</strong><small>People approve</small></div>
-</div></div></section>
-<section class="story-section "><div class="shell"><div class="story-heading reveal"><span class="section-number">Starting point</span><h2>The decision depended on whoever touched the file last.</h2></div><div class="story-content reveal"><ul class="story-bullets"><li>A 14-tab spreadsheet, updated at different times by five or more people.</li><li>Lookups broke whenever a name changed; each run needed five to eight filters and copy-paste between files.</li><li>Each update took two to four hours per person, and nobody could see why a line was on the list.</li></ul></div></div></section>
-<section class="story-section story-steps-section"><div class="shell"><div class="story-heading reveal"><span class="section-number">What I did</span><h2>Built the model, then the release discipline around it.</h2></div><div class="story-content reveal"><ul class="story-steps"><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11"/><path d="M16 9v8l5 3"/></svg><p><strong>A model that explains itself.</strong> Each record gets a decision point from a Monte Carlo simulation of demand over lead time plus the review period, at a chosen service level. Every recommendation shows its reason, the source of its lead time and its risk.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 7h17l-3-3M24 8l-3 3M25 24H8l3-3M8 24l3 3M8 8v16M24 8v16"/></svg><p><strong>Ranked data sources.</strong> Lead time comes from a ranked list: the vendor platform first, a legacy file second, a manual override last. Inputs are read from copies and never written, so the application cannot break the workflows that feed it.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="5" y="5" width="22" height="22" rx="2"/><path d="M12 5v22M5 12h22M18 17v4M18 24h.01"/></svg><p><strong>Failure that stays visible.</strong> Nothing may stop the analysis. A missing or broken input becomes an exception row with a reason, not a crash. The tool prepares an email draft but never sends one itself.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3l11 5v8c0 7-5 11-11 13C10 27 5 23 5 16V8zM11 16l4 4 7-8"/></svg><p><strong>Release discipline.</strong> Every release has a version number and ships only the files that changed. An update installer runs the full test suite and rolls back automatically if any test fails.</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 8h20M6 16h20M6 24h20M11 5v22M21 5v22"/></svg><p><strong>A staged rollout to users.</strong> Two more users run their own copies from a shared folder, with portable Python for machines that lack it. Viewers see results first; edit rights follow after five to ten decisions made together.</p></li></ul></div></div></section>
-<section class="story-callout section-navy"><div class="shell reveal"><span class="section-number">The hardest call</span><h2>Reverting a finished feature.</h2><p>I rolled back a release that worked, because new features were arriving faster than the pilot could prove the old ones. I froze features and put the effort into measured lead times instead.</p></div></section>
-<section class="story-results section-navy" id="results"><div class="shell">
-<div class="story-heading reveal"><span class="section-number">Results</span><h2>From a shared spreadsheet to a tool people rely on.</h2></div>
-<div class="story-result-figures  reveal"><div class="story-result-lead"><strong>122</strong><span>tests gate every release</span></div><div><strong>3</strong><span>users across 2 sites</span></div><div><strong>~5h → ~30m</strong><span>weekly planning cycle</span></div><div><strong>Nov 2026</strong><span>in weekly production use</span></div></div>
-<ul class="story-results-list reveal"><li>In weekly production use since November 2026, after a pilot against a recorded baseline</li><li>Teams in other provinces now ask for consultations on the approach</li><li>The team now verifies the list instead of building it by hand</li><li>Every release is versioned, ships changed files only and rolls back automatically on a failed test</li></ul>
-</div></section>
-<section class="story-callout section-navy"><div class="shell reveal"><span class="section-number">What comes next</span><h2>Measured lead times, not assumed ones.</h2><p>The next step replaces quoted lead times with measured ones, from six months of receipt and order records for the top ~400 records.</p></div></section>
-<section class="case-next">
-  <div class="shell case-inquiry">
-    <div><h2>Discuss a technical delivery role</h2>
-      <p>For technical project management, delivery and operations roles, contact me directly. Full CV and references are available on request.</p>
-    </div>
-    <a class="button button-secondary" href="mailto:pavlomalairov@gmail.com?subject=Project%20Management%20Opportunity">Discuss an opportunity</a>
-  </div>
-  <div class="shell case-next-grid"><a class="next-link" href="event-driven-platform.html"><span>Previous case</span><strong>← Event-Driven Data Platform on Microsoft 365</strong></a><a class="next-link" href="ai-transportation-delivery.html"><span>Next case</span><strong>From Technical Concept to Accepted Product →</strong></a></div>
-</section>
+<div class="case-context-bar" aria-label="Case constraints"><div class="shell"><span>Local, no server</span><span>Inputs read, never written</span><span>Release only on green tests</span></div></div>
+<section class="flagship-figures" aria-label="Key figures"><div class="shell"><div><strong>122</strong><span>automated tests gate every release</span></div><div><strong>~5h → ~30m</strong><span>weekly planning cycle</span></div><div><strong>Nov 2026</strong><span>in weekly production use</span></div></div></section>
+<section class="case-section " id="context"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">Context</span><h2>The decision depended on whoever touched the file last.</h2></div><div class="case-section-body reveal"><p class="lead">The weekly purchasing decision ran on a 14-tab spreadsheet, updated at different times by five or more people.</p><p>Lookups broke whenever a name changed. Each run needed five to eight filters and copy-paste between files, two to four hours per person, and nobody could see why a line was on the list. Fixed minimum and maximum levels in the vendor platform did not fit demand that arrives in irregular bursts.</p></div></div></section>
+<section class="case-section " id="role"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">My role</span><h2>Product owner and delivery lead, with AI doing the typing.</h2></div><div class="case-section-body reveal"><p class="lead">I designed the model, wrote the task briefs, approved every plan before code changed and owned the release gate. AI coding assistants implemented each change under those rules.</p></div></div><div class="role-split reveal"><div><h3>What I owned</h3><ul><li>Requirements and acceptance criteria</li><li>Model design and service-level policy</li><li>Task briefs, plan approval and review of every change</li><li>Test gate and release process</li><li>Rollout, user training and pilot evaluation</li></ul></div><div class="role-others"><h3>Decided or delivered by others</h3><ul><li>Manager and sales lead: users and reviewers</li><li>Purchasing: places the orders the tool recommends</li><li>AI coding assistants: implementation under approved plans</li><li>IT policy: no server, unsigned scripts blocked; it shaped the deployment</li></ul></div></div></div></section>
+<section class="case-section " id="decisions"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">Key decisions</span><h2>What I chose, and what I turned down.</h2></div></div><table class="decision-table reveal"><thead><tr><th>Decision</th><th>Options considered</th><th>Chosen, and why</th></tr></thead><tbody><tr><td>Decision rule</td><td data-label="Options considered"><span class="rejected">Keep fixed minimum and maximum levels</span><br/><span class="chosen">✓ Per-record Monte Carlo simulation</span></td><td data-label="Chosen, and why">Fixed levels left shortfall risk on irregular demand. Simulating demand over lead time plus the review period gives each record its own decision point, with its reason and risk.</td></tr><tr><td>Service level</td><td data-label="Options considered"><span class="rejected">95–99% by criticality</span><br/><span class="chosen">✓ Uniform 90%</span></td><td data-label="Chosen, and why">Higher levels produced decision points that were too large. Avoiding excess was the priority, and the trade-off was recorded.</td></tr><tr><td>Deployment</td><td data-label="Options considered"><span class="rejected">Shared server on a site PC</span><br/><span class="chosen">✓ Each user runs a copy from a shared folder</span></td><td data-label="Chosen, and why">A server needed infrastructure and IT changes. A shared folder with portable Python worked inside existing permissions.</td></tr><tr><td>Scope once the pilot started</td><td data-label="Options considered"><span class="rejected">Keep adding features</span><br/><span class="chosen">✓ Freeze features, improve data</span></td><td data-label="Chosen, and why">Features were arriving faster than the pilot could prove them. I reverted a finished release and moved the effort to measured lead times.</td></tr></tbody></table></div></section>
+<section class="case-section " id="product"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">The product</span><h2>Every recommendation explains itself.</h2></div><div class="case-section-body reveal"><p class="lead">Each line shows the decision point, the reason, where its lead time came from and the risk. Uncertain records go to review instead of disappearing.</p></div></div><figure class="artifact reveal"><div class="mock-app" role="img" aria-label="Recreated screen of the decision-support application with fictional records: a recommendations table with reason, lead-time source and risk for each line">
+<div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span>Decision Support · localhost</span><span class="ver">v2.7 · editor</span></div>
+<div class="mock-tabs"><span class="on">Recommendations</span><span>Open orders</span><span>Exceptions</span><span>Requests matched</span><span>Pilot report</span><span>Second site</span></div>
+<div class="mock-filters"><b>Show</b><span class="chip on">Recommended · 14</span><span class="chip">All records</span><span class="chip">Exceptions · 3</span><span class="chip">On order · 9</span><b style="margin-left:14px">Group</b><span class="chip">Metal working</span><span class="chip">MRO</span><b style="margin-left:14px">Service level</b><span class="chip">90%</span></div>
+<div class="mock-scroll"><table class="mock-table"><thead><tr><th>Record</th><th>Demand</th><th>Lead time</th><th>Position</th><th>Decision pt</th><th>Order</th><th>Reason</th><th>Risk</th></tr></thead><tbody>
+<tr><td>Carbide drill 6.8 mm</td><td>Steady</td><td class="num">12 d<span class="src">platform</span></td><td class="num">4</td><td class="num">7</td><td class="num"><b>10</b></td><td class="why">Below decision point; covers 12 d lead time plus 7 d review</td><td><span class="risk hi">High</span></td></tr>
+<tr><td>Thread mill M8</td><td>Intermittent</td><td class="num">18 d<span class="src">legacy</span></td><td class="num">2</td><td class="num">3</td><td class="num"><b>5</b></td><td class="why">Few demand events; decision point from 4,000 simulated scenarios</td><td><span class="risk md">Medium</span></td></tr>
+<tr><td>Turning insert CNMG</td><td>Steady</td><td class="num">9 d<span class="src">platform</span></td><td class="num">30</td><td class="num">40</td><td class="num"><b>50</b></td><td class="why">Position already counts 20 on order; no double count</td><td><span class="risk md">Medium</span></td></tr>
+<tr><td>Tap M6, spiral</td><td>Steady</td><td class="num">14 d<span class="src">manual</span></td><td class="num">6</td><td class="num">8</td><td class="num"><b>12</b></td><td class="why">Manual lead time overrides the platform value</td><td><span class="risk lo">Low</span></td></tr>
+<tr class="exc"><td>Reamer 10 mm H7</td><td>New</td><td class="num">—</td><td class="num">0</td><td class="num">—</td><td class="num">review</td><td class="why">Not enough history: sent to review with a reason and an owner</td><td><span class="risk md">Review</span></td></tr>
+</tbody></table></div>
+<div class="mock-foot"><span>Every line shows its reason, lead-time source and risk. Nothing leaves the list without a recorded reason.</span><span class="btns"><span class="btn">Export order file</span><span class="btn primary">Create email draft</span></span></div>
+</div><figcaption class="artifact-caption">Simplified recreation with fictional records and numbers. No client data, codes or screenshots.</figcaption></figure></div></section>
+<section class="case-section " id="release"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">Release discipline</span><h2>No green tests, no release.</h2></div><div class="case-section-body reveal"><p class="lead">Every release has a version number and ships only the files that changed. The installer runs the full suite and rolls back on any failure.</p></div></div><figure class="artifact reveal"><div class="terminal" role="img" aria-label="Release log: 122 tests pass, then the update installer installs the release; a failed test would restore the previous version"><div class="t-head">release log</div><pre><span class="dim">&gt; Run tests.bat</span>
+Ran 122 tests
+<span class="ok">OK</span>
+
+<span class="dim">&gt; Update tool.bat</span>
+  back up current version ............ done
+  install changed files only ......... done
+  run full test suite ................ <span class="ok">122 passed</span>
+  release ............................ <span class="ok">installed</span>
+<span class="warn">  any failed test → previous version restored automatically</span></pre></div><figcaption class="artifact-caption">Simplified recreation of the release sequence. Paths and file names removed.</figcaption></figure></div></section>
+<section class="case-section " id="risks"><div class="shell"><div class="case-section-grid"><div class="case-section-title reveal"><span class="section-number">Risks and issues</span><h2>Imperfect inputs were designed for, not wished away.</h2></div></div><table class="decision-table reveal"><thead><tr><th>Risk or issue</th><th>Response</th><th>Result</th></tr></thead><tbody><tr><td>Order records can be closed before receipt</td><td data-label="Response">Status derived from several sources plus an independent receipt log; never double-counted</td><td data-label="Result">Open orders stay visible until they arrive</td></tr><tr><td>Codes are typed inconsistently</td><td data-label="Response">Matching with and without prefixes, plus explicit exception rules</td><td data-label="Result">Imperfect codes still match; look-alike parts never merge</td></tr><tr><td>An input file is missing or broken</td><td data-label="Response">It becomes an exception row with a reason; the analysis continues</td><td data-label="Result">No silent gaps and no crashes</td></tr><tr><td>An update breaks something</td><td data-label="Response">Test-gated installer with automatic rollback</td><td data-label="Result">Users always run a version that passed all 122 tests</td></tr></tbody></table></div></section>
+<section class="case-section results-section section-navy" id="results"><div class="shell"><div class="results-heading reveal"><span class="section-number">Results</span><h2>From a shared spreadsheet to a tool people rely on.</h2></div><div class="results-grid reveal"><div><strong>122</strong><span>Automated tests gate every release</span></div><div><strong>~5h → ~30m</strong><span>Weekly planning cycle</span></div><div><strong>3 users</strong><span>Editor and viewer roles across 2 sites</span></div><div><strong>Nov 2026</strong><span>In weekly production use</span></div></div><div class="results-copy"><p class="lead">After a pilot against a recorded baseline, the team adopted the application for real weekly decisions.</p><p>The team now verifies the list instead of building it by hand. Teams in other provinces now ask for consultations on the approach.</p></div></div></section>
+<section class="case-section " id="next"><div class="shell case-section-grid"><div class="case-section-title reveal"><span class="section-number">What comes next</span><h2>Measured lead times, not quoted ones.</h2></div><div class="case-section-body reveal"><p>The next step replaces quoted lead times with measured ones, from six months of receipt and order records for the top ~400 records. The lesson from the pilot stays: a feature counts only once the evidence says it works.</p></div></div></section>
+<section class="case-next"><div class="shell"><div class="case-inquiry"><div><h2>Discuss a technical delivery role</h2><p>For technical project management, delivery and operations roles, contact me directly. Full CV and references are available on request.</p></div><a class="button" href="mailto:pavlomalairov@gmail.com?subject=Project%20Management%20Opportunity" data-analytics-event="discuss_opportunity_click" data-analytics-location="case-decision-support-application">Discuss an opportunity</a></div><div class="case-next-grid"><a class="next-link" href="production-implementation.html"><span>Previous case</span><strong>← Implementing a New Operating Model in a Production Plant</strong></a><a class="next-link" href="ai-transportation-delivery.html"><span>Next case</span><strong>From Technical Concept to Accepted Product →</strong></a></div></div></section>
 </main>
-<footer class="site-footer">
-  <div class="shell footer-grid">
-    <p>© 2026 Pavlo Malairov, PMP.</p>
-    <div class="footer-links"><a href="../privacy.html">Privacy</a></div>
-  </div>
-</footer>
-<script defer src="../js/site.js?v=79"></script>
+<footer class="site-footer"><div class="shell footer-grid"><p>© 2026 Pavlo Malairov, PMP.</p><div class="footer-links"><a href="../privacy.html">Privacy</a></div></div></footer>
+<script defer src="../js/site.js?v=80"></script>
 </body>
 </html>
